@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shiva The Mahadev | Multi-Service Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- DARK MODE -->
+<div class="theme-toggle" onclick="toggleTheme()">🌙</div>
+
+<!-- RUNNING TEXT -->
+<div class="running-text">
+    Welcome to Shiva The Mahadev — Electrical • Car Wash • Accessories • Trusted Service • Best Prices
+</div>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1>Shiva The Mahadev</h1>
+        <p>Electrical • Car Wash • Car Accessories & Modifications</p>
+        <a href="#services" class="btn">Explore Services</a>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="service-section">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card" onclick="location.href='electrical.html'">
+            <img src="https://i.imgur.com/YuUJjLJ.png" class="icon">
+            <h3>Electrical Shop</h3>
+            <p>Repair • Home Visit • Appliances</p>
+            <button class="card-btn">Open</button>
+        </div>
+
+        <div class="card" onclick="location.href='carwash.html'">
+            <img src="https://i.imgur.com/KxX2xYg.png" class="icon">
+            <h3>Car Wash</h3>
+            <p>Foam Wash • Interior Clean</p>
+            <button class="card-btn">Open</button>
+        </div>
+
+        <div class="card" onclick="location.href='accessories.html'">
+            <img src="https://i.imgur.com/QlY4FyQ.png" class="icon">
+            <h3>Car Accessories</h3>
+            <p>Seats • Lights • Music • Mods</p>
+            <button class="card-btn">Open</button>
+        </div>
+
+        <div class="card" onclick="location.href='gallery.html'">
+            <img src="https://i.imgur.com/Y8DfLLm.png" class="icon">
+            <h3>Gallery</h3>
+            <p>Work Pictures & Shop Photos</p>
+            <button class="card-btn">Open</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="section">
+    <h2 class="section-title">Car Wash Packages</h2>
+
+    <div class="cards">
+        <div class="card"><h3>Basic Wash</h3><p>Exterior + Tyres</p><strong>₹199</strong></div>
+        <div class="card"><h3>Foam Wash</h3><p>Foam + Vacuum</p><strong>₹349</strong></div>
+        <div class="card"><h3>Interior Clean</h3><p>Vacuum + Dashboard</p><strong>₹499</strong></div>
+        <div class="card"><h3>Polish</h3><p>Body Polish + Shine</p><strong>₹799</strong></div>
+    </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section">
+    <h2 class="section-title">Customer Reviews</h2>
+    <div class="cards">
+        <div class="card"><p>"Excellent electrical repair service!"</p><strong>- Ritik</strong></div>
+        <div class="card"><p>"Car wash quality is top-notch!"</p><strong>- Shubham</strong></div>
+        <div class="card"><p>"Accessories quality very good."</p><strong>- Raksham</strong></div>
+    </div>
+</section>
+
+<!-- BOOKING FORM -->
+<section class="section" id="booking">
+    <h2 class="section-title">Book a Service</h2>
+
+    <form onsubmit="sendBooking(event)" class="booking-form">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="number" id="phone" placeholder="Phone Number" required>
+        <select id="service">
+            <option>Electrical Service</option>
+            <option>Car Wash</option>
+            <option>Car Accessories</option>
+        </select>
+        <textarea id="message" placeholder="Describe your issue"></textarea>
+        <button class="btn">Send to WhatsApp</button>
+    </form>
+</section>
+
+<!-- MAP -->
+<section class="section">
+    <h2 class="section-title">Find Us</h2>
+    <iframe class="map"
+        src="https://maps.google.com/maps?q=ward%20no.3%20manjoo%20road%20Arki&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+    <h2 class="section-title">Contact</h2>
+    <p><strong>Shop Name:</strong> Shiva The Mahadev</p>
+    <p><strong>Email:</strong> Mahadev123@gmail.com</p>
+    <p><strong>Phone:</strong> Ritik - 8580465122</p>
+    <p><strong>Phone:</strong> Shubham - 9317953075</p>
+    <p><strong>Phone:</strong> Raksham - 8219588639</p>
+    <p><strong>Address:</strong> Ward No. 3, Manjoo Road, Arki, Solan, Himachal Pradesh - 173208</p>
+</section>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/918580465122" class="whatsapp">💬</a>
+
+<!-- BOTTOM NAV -->
+<div class="bottom-nav">
+    <a href="index.html">🏠</a>
+    <a href="#services">🛠</a>
+    <a href="#booking">📅</a>
+    <a href="#contact">📞</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

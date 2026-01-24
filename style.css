@@ -1,0 +1,46 @@
+/* GLOBAL */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Poppins;background:linear-gradient(45deg,#1a73e8,#6a11cb,#2575fc,#ff6a00);background-size:400% 400%;animation:flow 10s infinite;color:white;}
+@keyframes flow{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+
+.running-text{width:100%;background:rgba(255,255,255,0.2);padding:10px;font-size:18px;white-space:nowrap;overflow:hidden;animation:rt 12s linear infinite;}
+@keyframes rt{from{transform:translateX(100%);}to{transform:translateX(-100%);}}
+
+/* HERO */
+.hero{height:70vh;background:url('https://i.imgur.com/11jEQuM.jpeg') center/cover no-repeat;position:relative;display:flex;justify-content:center;align-items:center;}
+.overlay{position:absolute;width:100%;height:100%;background:rgba(0,0,0,0.5);}
+.hero-content{position:relative;text-align:center;color:#fff;animation:fade 1.5s;}
+.hero-content h1{font-size:36px;text-shadow:0 3px 10px #000;}
+.btn{display:inline-block;padding:12px 25px;background:linear-gradient(90deg,#ff8c00,#ff3d00);border-radius:40px;color:white;text-decoration:none;font-size:18px;font-weight:bold;transition:.3s;}
+.btn:hover{transform:scale(1.1);}
+
+/* CARDS */
+.section-title{text-align:center;font-size:32px;margin:25px 0;text-shadow:0 2px 8px #000;}
+.cards{display:flex;flex-direction:column;gap:20px;width:90%;margin:auto;}
+.card{background:rgba(255,255,255,0.15);backdrop-filter:blur(10px);padding:20px;border-radius:15px;text-align:center;transition:.3s;box-shadow:0 4px 12px rgba(0,0,0,.3);}
+.card:hover{transform:scale(1.05);}
+.icon{width:80px;margin-bottom:15px;}
+.card-btn{background:linear-gradient(90deg,#1a73e8,#6a11cb);padding:10px 20px;border-radius:25px;color:#fff;border:none;margin-top:10px;}
+
+/* FORM */
+.booking-form{display:flex;flex-direction:column;gap:12px;width:90%;margin:auto;}
+.booking-form input, .booking-form select, .booking-form textarea{
+    padding:12px;border:none;border-radius:10px;font-size:16px;
+}
+
+/* MAP */
+.map{width:100%;height:300px;border:none;border-radius:10px;}
+
+/* WHATSAPP */
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;padding:12px 15px;font-size:30px;border-radius:50%;text-decoration:none;}
+
+/* BOTTOM NAV */
+.bottom-nav{position:fixed;bottom:0;left:0;width:100%;background:rgba(0,0,0,.7);display:flex;justify-content:space-around;padding:10px 0;}
+.bottom-nav a{color:white;font-size:22px;text-decoration:none;}
+
+/* DARK MODE */
+.dark body{background:black;}
+.theme-toggle{position:fixed;top:20px;right:20px;font-size:25px;background:white;color:black;padding:8px;border-radius:50%;}
+
+/* ANIMATIONS */
+@keyframes fade{from{opacity:0;}to{opacity:1;}}
