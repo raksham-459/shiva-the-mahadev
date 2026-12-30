@@ -1,27 +1,267 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Car Wash | Shiva The Mahadev</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Wash &amp; Detailing Studio | Shiva The Mahadev, Arki</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163342'/%3E%3Cpath d='M17 5L8 18h7l-1 9 9-13h-7l1-9z' fill='%23ED6B24'/%3E%3C/svg%3E">
+    <meta name="description" content="High-pressure car wash, snow foam wash, deep interior vacuuming, and machine body polishing starting at ₹199 in Arki, Solan (HP).">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<script>if(localStorage.getItem('stm_theme')==='dark')document.body.classList.add('dark');</script>
 
-<div class="running-text">Foam Wash • Interior Clean • Polishing</div>
+<div class="topbar">
+    <div class="container topbar-inner">
+        <div class="topbar-group">
+            <span class="topbar-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Ward No. 3, Manjoo Road, Arki, Solan (HP) - 173208
+            </span>
+            <span class="topbar-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Open Daily: 8:30 AM – 8:00 PM
+            </span>
+        </div>
+        <div class="topbar-group">
+            <a href="tel:+919317953075" class="topbar-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Call Shubham +91 93179 53075
+            </a>
+        </div>
+    </div>
+</div>
 
-<section class="section">
-    <h2 class="section-title">Car Wash Services</h2>
+<header class="site-header" id="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="Shiva The Mahadev Home">
+            <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </span>
+            <span class="brand-text">
+                <span class="brand-name">Shiva The Mahadev</span>
+                <span class="brand-sub">Arki Multi-Service Hub</span>
+            </span>
+        </a>
 
-    <div class="cards">
-        <div class="card"><h3>Foam Wash</h3><p>High quality shampoo wash.</p></div>
-        <div class="card"><h3>Interior Vacuum</h3><p>Deep clean + dashboard clean.</p></div>
-        <div class="card"><h3>Polish</h3><p>Full body polish + shine.</p></div>
+        <nav class="main-nav" aria-label="Primary navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="electrical.html" class="nav-link">Electrical</a>
+            <a href="carwash.html" class="nav-link active">Car Wash</a>
+            <a href="accessories.html" class="nav-link">Accessories</a>
+            <a href="gallery.html" class="nav-link">Gallery</a>
+        </nav>
+
+        <div class="header-actions">
+            <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle dark mode">
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            </button>
+            <a href="index.html?service=Car%20Wash#booking" class="btn btn-primary btn-sm header-cta">Book Wash</a>
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+        </div>
     </div>
 
-    <div style="text-align:center;margin-top:20px;">
-        <a class="btn" href="index.html">⬅ Back</a>
+    <div class="mobile-drawer" id="mobile-drawer">
+        <nav class="mobile-drawer-nav" aria-label="Mobile navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="electrical.html" class="nav-link">Electrical Shop</a>
+            <a href="carwash.html" class="nav-link active">Car Wash &amp; Detailing</a>
+            <a href="accessories.html" class="nav-link">Car Accessories</a>
+            <a href="gallery.html" class="nav-link">Work Gallery</a>
+        </nav>
+        <div class="mobile-drawer-cta">
+            <a href="index.html?service=Car%20Wash#booking" class="btn btn-primary btn-sm">Book Wash</a>
+            <a href="tel:+919317953075" class="btn btn-secondary btn-sm">Call Bay</a>
+        </div>
     </div>
-</section>
+</header>
 
+<main>
+    <section class="subpage-hero">
+        <img src="assets/service-carwash.jpg" alt="Car covered in rich snow foam during high-pressure wash" class="hero-bg">
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="container">
+            <div class="subpage-hero-content">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span aria-hidden="true">/</span>
+                    <span>Car Wash</span>
+                </nav>
+                <h1>Car Wash &amp; Paint Detailing</h1>
+                <p>Swirl-safe snow foam washing, thorough cabin vacuuming, and high-gloss body polishing built for dusty mountain roads.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header section-header--center">
+                <span class="section-eyebrow">Packages</span>
+                <h2 class="section-title">Choose Your Car Wash Plan</h2>
+                <p class="section-subtitle">Click any package to jump straight to booking with your wash tier pre-selected.</p>
+            </div>
+
+            <div class="packages-grid">
+                <article class="package-card">
+                    <h3 class="package-tier">Basic Wash</h3>
+                    <p class="package-desc">Fast exterior rinse, mud removal &amp; tyre clean.</p>
+                    <div class="package-price">₹199</div>
+                    <div class="package-meta">20–25 mins</div>
+                    <ul class="check-list">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>High-pressure wheel &amp; body rinse</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Shampoo wash &amp; tyre brush</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Clean microfiber wipe-down</li>
+                    </ul>
+                    <a href="index.html?service=Car%20Wash&amp;option=Basic%20Wash%20(%E2%82%B9199)#booking" class="btn btn-secondary">Book Basic Wash</a>
+                </article>
+
+                <article class="package-card package-card--featured">
+                    <span class="package-badge">Best Value</span>
+                    <h3 class="package-tier">Foam Wash</h3>
+                    <p class="package-desc">Rich pH-balanced snow foam wash &amp; full cabin vacuuming.</p>
+                    <div class="package-price">₹349</div>
+                    <div class="package-meta">35–40 mins</div>
+                    <ul class="check-list">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Thick snow-foam soak &amp; mitt wash</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Mats, carpets &amp; seats vacuumed</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Tyre shine &amp; glass detailing</li>
+                    </ul>
+                    <a href="index.html?service=Car%20Wash&amp;option=Foam%20Wash%20(%E2%82%B9349)#booking" class="btn btn-primary">Book Foam Wash</a>
+                </article>
+
+                <article class="package-card">
+                    <h3 class="package-tier">Interior Clean</h3>
+                    <p class="package-desc">Deep interior restoration, dashboard care &amp; foam wash.</p>
+                    <div class="package-price">₹499</div>
+                    <div class="package-meta">50–60 mins</div>
+                    <ul class="check-list">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Complete Foam Wash included</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Dashboard, trims &amp; console polish</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Door jambs, roof &amp; AC vent clean</li>
+                    </ul>
+                    <a href="index.html?service=Car%20Wash&amp;option=Interior%20Clean%20(%E2%82%B9499)#booking" class="btn btn-secondary">Book Interior Clean</a>
+                </article>
+
+                <article class="package-card">
+                    <h3 class="package-tier">Polish &amp; Shine</h3>
+                    <p class="package-desc">Full wash, cabin clean &amp; rotary body polishing for mirror gloss.</p>
+                    <div class="package-price">₹799</div>
+                    <div class="package-meta">90 mins</div>
+                    <ul class="check-list">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Complete Wash + Interior Clean</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Machine compound &amp; gloss wax</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Deep UV paint protection</li>
+                    </ul>
+                    <a href="index.html?service=Car%20Wash&amp;option=Polish%20%26%20Shine%20(%E2%82%B9799)#booking" class="btn btn-secondary">Book Polish &amp; Shine</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Our 4-Step Process</span>
+                <h2 class="section-title">How We Protect Your Paint</h2>
+            </div>
+
+            <div class="grid-4">
+                <article class="info-card">
+                    <span class="step-num">STEP 01</span>
+                    <h3>Pre-Rinse &amp; Underbody</h3>
+                    <p>High-pressure rinse lifts loose mountain grit and road mud before any cloth touches the paint.</p>
+                </article>
+                <article class="info-card">
+                    <span class="step-num">STEP 02</span>
+                    <h3>Rich Snow Foam</h3>
+                    <p>Thick pH-neutral foam blankets the vehicle to safely dissolve grime, grease, and bug residue.</p>
+                </article>
+                <article class="info-card">
+                    <span class="step-num">STEP 03</span>
+                    <h3>Cabin &amp; Trim Care</h3>
+                    <p>Deep vacuuming across seats, mats, and boot space followed by non-greasy dashboard conditioning.</p>
+                </article>
+                <article class="info-card">
+                    <span class="step-num">STEP 04</span>
+                    <h3>Microfiber Dry &amp; Polish</h3>
+                    <p>Plush microfiber drying leaves zero water spots, finished with tyre dressing or machine wax.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-brand">Shiva The Mahadev</div>
+                <p class="footer-desc">Trusted neighborhood hub in Arki for electrical repairs, home visits, car wash, and accessories.</p>
+            </div>
+            <div>
+                <h3 class="footer-heading">Services</h3>
+                <ul class="footer-links">
+                    <li><a href="electrical.html">Electrical Shop &amp; Home Visit</a></li>
+                    <li><a href="carwash.html">Car Wash &amp; Polishing</a></li>
+                    <li><a href="accessories.html">Car Accessories &amp; Mods</a></li>
+                    <li><a href="gallery.html">Work Gallery</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html#packages">Car Wash Packages</a></li>
+                    <li><a href="index.html#booking">Book a Service</a></li>
+                    <li><a href="index.html#contact">Find Us on Map</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="footer-heading">Contact</h3>
+                <ul class="footer-links">
+                    <li><a href="tel:+918580465122">Ritik: +91 85804 65122</a></li>
+                    <li><a href="tel:+919317953075">Shubham: +91 93179 53075</a></li>
+                    <li><a href="tel:+918219588639">Raksham: +91 82195 88639</a></li>
+                    <li><a href="mailto:Mahadev123@gmail.com">Mahadev123@gmail.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Shiva The Mahadev, Arki (Solan, HP).</span>
+            <span>Ward No. 3, Manjoo Road, Arki - 173208</span>
+        </div>
+    </div>
+</footer>
+
+<a href="https://wa.me/918580465122?text=Hello%20Shiva%20The%20Mahadev%2C%20I%20would%20like%20to%20book%20a%20Car%20Wash." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <span>WhatsApp</span>
+</a>
+
+<nav class="mobile-bottom-bar" aria-label="Mobile quick actions">
+    <a href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        Home
+    </a>
+    <a href="carwash.html" class="active">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+        Car Wash
+    </a>
+    <a href="index.html?service=Car%20Wash#booking">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Book
+    </a>
+    <a href="tel:+919317953075">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call
+    </a>
+</nav>
+
+<script src="script.js"></script>
 </body>
 </html>
